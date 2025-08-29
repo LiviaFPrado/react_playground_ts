@@ -9,10 +9,13 @@ interface cardProps {
 function Card(props: cardProps) {
     return (
         <>
-            <h1>Card:</h1>
-            <h2>{props.titulo}</h2>
-            <p>{props.texto}</p>
-            <img src={props.img} alt="" />
+            <div className="flex justify-center">
+                <h1>Card:</h1>
+                <h2>{props.titulo}</h2>
+                <p>{props.texto}</p>
+                <img src={props.img} alt="" className="rounded-xl w-40" />
+
+            </div>
         </>
     )
 }

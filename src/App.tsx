@@ -1,4 +1,6 @@
 import './App.css'
+import Footer from './componentes/footer/Footer'
+import Navbar from './componentes/navbar/Navbar'
 import Contador from './pages/contador/Contador'
 import Home from './pages/home/Home'
 import Login from './pages/login/Login'
@@ -8,14 +10,11 @@ function App() {
 
   return (
     <>
-      {/* <Home /> */}
-      <Contador />
-      <div>------------------------------------------------</div>
-      <Tarefa />
-      <div>------------------------------------------------</div>
-      <Login />
+      <Navbar />
+      <Home />
+      <Footer />
     </>
-  )
+  );
 }
 
 export default App
